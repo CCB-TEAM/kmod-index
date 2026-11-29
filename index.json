@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-29T06:23:36Z",
+ "generated": "2026-11-29T07:07:11Z",
  "blocked": [],
  "mods": [
   {
@@ -91,6 +91,40 @@
    "stars": 0,
    "downloads": 55,
    "updated": "2026-11-26",
+   "verified": false
+  },
+  {
+   "id": "hand_leak_flip",
+   "name": "对手手牌翻面（视野版·不抖）",
+   "author": "rgky7891",
+   "description": "把对手手牌的卡背换成真实牌面。不改变牌的位置，只调整相机视野让整排手牌进入画面，画面稳定不抖动。",
+   "versions": [
+    {
+     "version": "2.6.1",
+     "url": "https://github.com/mourenhou5-jpg/hand_leak_flip/releases/download/v2.6.1/hand_leak_flip.kmod",
+     "sha256": "2a622b3bef8074a82eb6331109ee7a585074cbb6802e7db49ac166650a8c0647",
+     "size": 307376,
+     "published": "2026-11-29",
+     "platforms": [
+      "Android",
+      "Windows"
+     ],
+     "native": false,
+     "paks": false,
+     "permissions": [],
+     "depends": [
+      "kmod>=0.2.0",
+      "kards>=1.61"
+     ],
+     "downloads": 0
+    }
+   ],
+   "icon": "icons/hand_leak_flip.png",
+   "cover": "covers/hand_leak_flip.png",
+   "repo": "https://github.com/mourenhou5-jpg/hand_leak_flip",
+   "stars": 0,
+   "downloads": 0,
+   "updated": "2026-11-29",
    "verified": false
   }
  ]
