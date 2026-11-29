@@ -1,6 +1,6 @@
 # kmod-index
 
-KMod Launcher 的模组索引。`index.json` 由 GitHub Actions 每 3 小时自动生成，不需要提 PR。
+KMod Launcher 的模组索引。`index.json` 由 GitHub Actions 每 30 分钟自动生成，不需要提 PR。
 
 ## 发布你的模组
 
