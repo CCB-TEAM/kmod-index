@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-28T11:45:20Z",
+ "generated": "2026-11-29T06:23:36Z",
  "blocked": [],
  "mods": [
   {
@@ -27,7 +27,7 @@
       "kmod>=0.4.0",
       "kards>=1.50"
      ],
-     "downloads": 9
+     "downloads": 10
     },
     {
      "version": "0.2.2",
@@ -89,7 +89,7 @@
    ],
    "repo": "https://github.com/CCB-TEAM/kmod-card-art",
    "stars": 0,
-   "downloads": 54,
+   "downloads": 55,
    "updated": "2026-11-26",
    "verified": false
   }
