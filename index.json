@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-29T08:09:43Z",
+ "generated": "2026-11-29T15:49:24Z",
  "blocked": [],
  "mods": [
   {
@@ -8,6 +8,7 @@
    "name": "游戏失败自动跳转原神",
    "author": "CCB-TEAM",
    "description": "对局失败后自动打开原神；手机上没装原神就打开原神官网。",
+   "icon": "icons/auto_genshin.png",
    "versions": [
     {
      "version": "1.0.0",
@@ -24,13 +25,12 @@
      "depends": [
       "kmod>=0.4.0"
      ],
-     "downloads": 0
+     "downloads": 2
     }
    ],
-   "icon": "icons/auto_genshin.png",
    "repo": "https://github.com/kardswalker/auto-genshin",
    "stars": 0,
-   "downloads": 0,
+   "downloads": 2,
    "updated": "2026-11-29",
    "verified": false
   },
@@ -58,7 +58,7 @@
       "kmod>=0.4.0",
       "kards>=1.50"
      ],
-     "downloads": 12
+     "downloads": 13
     },
     {
      "version": "0.2.2",
@@ -120,7 +120,7 @@
    ],
    "repo": "https://github.com/CCB-TEAM/kmod-card-art",
    "stars": 0,
-   "downloads": 57,
+   "downloads": 58,
    "updated": "2026-11-26",
    "verified": false
   },
@@ -129,6 +129,8 @@
    "name": "对手手牌翻面（下移版·会抖）",
    "author": "如果可以",
    "description": "把对手手牌下移到屏幕中间并翻面。游戏每帧会把牌拉回原位，抽牌重排时牌会上下跳动。想要稳定画面请改用「视野版」。⚠ 使用有封号风险，请自行承担。",
+   "icon": "icons/hand_leak_flip_move.png",
+   "cover": "covers/hand_leak_flip_move.png",
    "versions": [
     {
      "version": "2.6.3",
@@ -147,7 +149,7 @@
       "kmod>=0.2.0",
       "kards>=1.61"
      ],
-     "downloads": 0
+     "downloads": 3
     },
     {
      "version": "2.6.2",
@@ -166,14 +168,12 @@
       "kmod>=0.2.0",
       "kards>=1.61"
      ],
-     "downloads": 0
+     "downloads": 1
     }
    ],
-   "icon": "icons/hand_leak_flip_move.png",
-   "cover": "covers/hand_leak_flip_move.png",
    "repo": "https://github.com/mourenhou5-jpg/hand_leak_flip",
    "stars": 1,
-   "downloads": 5,
+   "downloads": 11,
    "updated": "2026-11-29",
    "verified": false
   }
