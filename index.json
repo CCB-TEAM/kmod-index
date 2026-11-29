@@ -1,8 +1,39 @@
 {
  "schema": 1,
- "generated": "2026-11-29T07:07:11Z",
+ "generated": "2026-11-29T08:09:43Z",
  "blocked": [],
  "mods": [
+  {
+   "id": "auto_genshin",
+   "name": "游戏失败自动跳转原神",
+   "author": "CCB-TEAM",
+   "description": "对局失败后自动打开原神；手机上没装原神就打开原神官网。",
+   "versions": [
+    {
+     "version": "1.0.0",
+     "url": "https://github.com/kardswalker/auto-genshin/releases/download/v1.0.0/auto_genshin-1.0.0.kmod",
+     "sha256": "9667688d49d926c53506d5533f5b4f58d7721b485c5595fbb50f6d90f8ae5cbc",
+     "size": 146940,
+     "published": "2026-11-29",
+     "platforms": [
+      "Android"
+     ],
+     "native": true,
+     "paks": false,
+     "permissions": [],
+     "depends": [
+      "kmod>=0.4.0"
+     ],
+     "downloads": 0
+    }
+   ],
+   "icon": "icons/auto_genshin.png",
+   "repo": "https://github.com/kardswalker/auto-genshin",
+   "stars": 0,
+   "downloads": 0,
+   "updated": "2026-11-29",
+   "verified": false
+  },
   {
    "id": "card_art",
    "name": "Card Art Switcher",
@@ -27,7 +58,7 @@
       "kmod>=0.4.0",
       "kards>=1.50"
      ],
-     "downloads": 10
+     "downloads": 12
     },
     {
      "version": "0.2.2",
@@ -89,21 +120,40 @@
    ],
    "repo": "https://github.com/CCB-TEAM/kmod-card-art",
    "stars": 0,
-   "downloads": 55,
+   "downloads": 57,
    "updated": "2026-11-26",
    "verified": false
   },
   {
-   "id": "hand_leak_flip",
-   "name": "对手手牌翻面（视野版·不抖）",
-   "author": "rgky7891",
-   "description": "把对手手牌的卡背换成真实牌面。不改变牌的位置，只调整相机视野让整排手牌进入画面，画面稳定不抖动。",
+   "id": "hand_leak_flip_move",
+   "name": "对手手牌翻面（下移版·会抖）",
+   "author": "如果可以",
+   "description": "把对手手牌下移到屏幕中间并翻面。游戏每帧会把牌拉回原位，抽牌重排时牌会上下跳动。想要稳定画面请改用「视野版」。⚠ 使用有封号风险，请自行承担。",
    "versions": [
     {
-     "version": "2.6.1",
-     "url": "https://github.com/mourenhou5-jpg/hand_leak_flip/releases/download/v2.6.1/hand_leak_flip.kmod",
-     "sha256": "2a622b3bef8074a82eb6331109ee7a585074cbb6802e7db49ac166650a8c0647",
-     "size": 307376,
+     "version": "2.6.3",
+     "url": "https://github.com/mourenhou5-jpg/hand_leak_flip/releases/download/v2.6.3-move/hand_leak_flip_move.kmod",
+     "sha256": "ecd21e474718d2658c27c21f542d3413251284e1ceb5c49acfbc71abc38256bd",
+     "size": 307461,
+     "published": "2026-11-29",
+     "platforms": [
+      "Android",
+      "Windows"
+     ],
+     "native": false,
+     "paks": false,
+     "permissions": [],
+     "depends": [
+      "kmod>=0.2.0",
+      "kards>=1.61"
+     ],
+     "downloads": 0
+    },
+    {
+     "version": "2.6.2",
+     "url": "https://github.com/mourenhou5-jpg/hand_leak_flip/releases/download/v2.6.2-move/hand_leak_flip_move.kmod",
+     "sha256": "0252c9dd3a1cda0ea4adcc714c30b80a2668fdae980d745d747cca5d006216ff",
+     "size": 307416,
      "published": "2026-11-29",
      "platforms": [
       "Android",
@@ -119,11 +169,11 @@
      "downloads": 0
     }
    ],
-   "icon": "icons/hand_leak_flip.png",
-   "cover": "covers/hand_leak_flip.png",
+   "icon": "icons/hand_leak_flip_move.png",
+   "cover": "covers/hand_leak_flip_move.png",
    "repo": "https://github.com/mourenhou5-jpg/hand_leak_flip",
-   "stars": 0,
-   "downloads": 0,
+   "stars": 1,
+   "downloads": 5,
    "updated": "2026-11-29",
    "verified": false
   }
