@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-18T05:02:08Z",
+ "generated": "2026-12-18T11:07:54Z",
  "blocked": [],
  "mods": [
   {
@@ -58,7 +58,7 @@
       "kmod>=0.4.0",
       "kards>=1.50"
      ],
-     "downloads": 27
+     "downloads": 28
     },
     {
      "version": "0.2.2",
@@ -120,7 +120,7 @@
    ],
    "repo": "https://github.com/CCB-TEAM/kmod-card-art",
    "stars": 0,
-   "downloads": 78,
+   "downloads": 79,
    "updated": "2026-11-26",
    "verified": false
   },
@@ -173,7 +173,7 @@
    ],
    "repo": "https://github.com/mourenhou5-jpg/hand_leak_flip",
    "stars": 1,
-   "downloads": 145,
+   "downloads": 148,
    "updated": "2026-11-29",
    "verified": false
   }
