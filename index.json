@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-26T01:36:00Z",
+ "generated": "2026-12-26T07:47:45Z",
  "blocked": [],
  "mods": [
   {
@@ -25,12 +25,12 @@
      "depends": [
       "kmod>=0.4.0"
      ],
-     "downloads": 7
+     "downloads": 8
     }
    ],
    "repo": "https://github.com/kardswalker/auto-genshin",
    "stars": 0,
-   "downloads": 7,
+   "downloads": 8,
    "updated": "2026-11-29",
    "verified": false
   },
@@ -58,7 +58,7 @@
       "kmod>=0.4.0",
       "kards>=1.50"
      ],
-     "downloads": 35
+     "downloads": 36
     },
     {
      "version": "0.2.2",
@@ -120,7 +120,7 @@
    ],
    "repo": "https://github.com/CCB-TEAM/kmod-card-art",
    "stars": 1,
-   "downloads": 86,
+   "downloads": 87,
    "updated": "2026-11-26",
    "verified": false
   },
@@ -149,7 +149,7 @@
       "kmod>=0.2.0",
       "kards>=1.61"
      ],
-     "downloads": 24
+     "downloads": 25
     },
     {
      "version": "2.6.2",
@@ -173,7 +173,7 @@
    ],
    "repo": "https://github.com/mourenhou5-jpg/hand_leak_flip",
    "stars": 1,
-   "downloads": 253,
+   "downloads": 258,
    "updated": "2026-11-29",
    "verified": false
   }
