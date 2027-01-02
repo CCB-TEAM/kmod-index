@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2027-01-02T06:59:45Z",
+ "generated": "2027-01-02T14:23:00Z",
  "blocked": [],
  "mods": [
   {
@@ -149,7 +149,7 @@
       "kmod>=0.2.0",
       "kards>=1.61"
      ],
-     "downloads": 35
+     "downloads": 37
     },
     {
      "version": "2.6.2",
@@ -173,7 +173,7 @@
    ],
    "repo": "https://github.com/mourenhou5-jpg/hand_leak_flip",
    "stars": 1,
-   "downloads": 350,
+   "downloads": 355,
    "updated": "2026-11-29",
    "verified": false
   }
